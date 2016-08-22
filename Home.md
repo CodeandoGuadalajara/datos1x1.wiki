@@ -4,7 +4,7 @@ Lo que estamos trabajando en este proyecto, es una [plataforma de consulta de da
 
 La plataforma actualmente se encuentra en Wordpress 4.6. 
 
-Mira el setup de la plataforma.
+Mira el setup de la plataforma.  
 Mira el workflow de publicación.
 
 El roadmap que creemos que debe ser recorrido para este proyecto es:
