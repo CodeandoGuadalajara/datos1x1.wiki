@@ -24,3 +24,4 @@
 | Image Metadata Cruncher | 1.8 | Sí | Extrae los datos EXIF de las fotos |  No queda claro si este o Exifography son los activos |
 | Contact Form 7 Map Field | 2.3 | Sí | Provee un mapa con coordenadas para marcar ubicaciones dentro de la forma de contacto | Está activado pero no está ligado a las formas de contacto |
 | Post list | 1.1 | Sí | Toma todos los posts de equis categoría usando "shortcode" | Sospechamos que la función es separar las fotos de los ensayos, las únicas dos categorías existentes | 
+| Annual Archive | 1.4.5 | No | Despliega contenido diario, semanal, mensual o anual usando "shortcode" | Sospechamos que es la función que hace que se despliegue únicamente el contenido del día en la landing page | 
