@@ -5,9 +5,9 @@
 #### Los siguientes plugins están activos, y conocemos su función:  
 
 
-| Plugin        | Versión | Actualizado  | Función  |
-| ------------- |:-------:|:-------:|--------|
-| Advanced Custom Fields | 4.4.3 | No | Provee campos específicos en las entradas, para rellenar la BD correctamente. (un campo para autor, otro para título de la foto, etc.)  |
+| Plugin        | Versión | Actualizado  | Función  | Función  |
+| ------------- |:-------:|:-------:|--------|--------|
+| Advanced Custom Fields | 4.4.3 | No | Provee campos específicos en las entradas, para rellenar la BD correctamente. (un campo para autor, otro para título de la foto, etc.)  |gfdgfg|
 | Relevanssi | 3.5 | No | Reemplaza el motor de búsqueda de wordpress con uno de búsqueda por relevancia |
 | Like this | 1.6.2 | Sí | Pone un botón de WOW para cada post, sin necesidad de que el usuario final haga login |
 | Comments facebook and share button | 2.2.2 | Sí | Permite comentarios y shares a través de facebook |
